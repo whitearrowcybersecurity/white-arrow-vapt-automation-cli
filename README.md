@@ -1,8 +1,7 @@
-# white-arrow-vapt-automation-cli
+White Arrow Cybersecurity - Automation for VAPT
+
 Cross-platform CLI that automates VAPT testing across Web, Mobile, API, and Network/Infrastructure using open-source tools menu-driven, with auto-generated HTML/PDF/Word reports.
 
-**White Arrow Cybersecurity - Automation for VAPT
-**
 A menu-driven, cross-platform CLI that automates VAPT testing across four categories:
 
 Category	What it covers
@@ -10,7 +9,7 @@ Category	What it covers
 📱 Mobile Application	apkleaks, apkid, mobsfscan
 🔌 API	arjun, schemathesis, kiterunner
 🖧 Network / Infrastructure	subfinder, httpx, cewl, nmap, rustscan, masscan, nuclei, netexec, searchsploit
-No flags to memorize — pick a category, pick tools, enter a target, get a report
+No flags to memorize pick a category, pick tools, enter a target, get a report
 Auto-installs missing tools (apt/dnf/pacman/brew/choco/go/cargo/pip)
 Outputs: raw .txt logs per tool + merged JSON, HTML, PDF, DOCX reports
 Works identically on Windows, Linux, macOS
